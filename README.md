@@ -51,11 +51,9 @@ La ISO queda en la carpeta `build/` con el nombre `alba-normal-FECHA.iso` o `alb
 ## Si el build falla
 Revisa las últimas líneas de `build/build.log`. Los paquetes de la edición Gamer se instalan uno por uno, así que si alguno no existe solo se muestra un aviso (`AVISO: no se pudo instalar ...`) y el build continúa.
 
-## Apoyar el proyecto
-Las donaciones se usarán para equipos de pruebas, hosting y tiempo de desarrollo. (Enlace próximamente.)
 
 ## Contribuir
 Pronto habrá guía de contribución, plantillas de reportes y una comunidad abierta. Por ahora el proyecto está en fase de prototipo.
 
-## Licencia
-Por definir (GPL-3.0 recomendada).
+
+
