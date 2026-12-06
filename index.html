@@ -1,0 +1,434 @@
+<!doctype html>
+<!--
+  Página de Alba para GitHub Pages.
+  Antes de publicar: busca "TU_USUARIO" y reemplázalo por tu usuario de GitHub
+  (y "alba-linux" si le pusiste otro nombre al repositorio).
+-->
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Alba: tu nuevo comienzo en Linux</title>
+<meta name="description" content="Alba es una distribución Linux basada en Debian, ligera y fácil de instalar. Proyecto en etapa temprana: todavía no hay ISO para descargar.">
+<link rel="icon" href="alba-logo.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Nunito:wght@700;800&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --noche: #0A1128;
+    --noche-2: #101A3A;
+    --crepusculo: #6B3B72;
+    --coral: #FF7A4D;
+    --sol: #FFD36B;
+    --texto: #EAEFF8;
+    --suave: #A9B5D1;
+    --linea: rgba(255, 255, 255, 0.16);
+    --titulos: "Nunito", "Segoe UI", system-ui, sans-serif;
+    --cuerpo: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+
+  * { box-sizing: border-box; }
+
+  html { scroll-behavior: smooth; }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+  body {
+    margin: 0;
+    background: var(--noche);
+    color: var(--texto);
+    font-family: var(--cuerpo);
+    font-size: 1.0625rem;
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  a { color: var(--sol); text-underline-offset: 3px; }
+  a:hover { color: #fff; }
+
+  :focus-visible {
+    outline: 3px solid var(--sol);
+    outline-offset: 3px;
+    border-radius: 4px;
+  }
+
+  h1, h2, h3 {
+    font-family: var(--titulos);
+    font-weight: 800;
+    line-height: 1.1;
+    margin: 0;
+    letter-spacing: -0.01em;
+  }
+
+  h2 { font-size: clamp(1.7rem, 3.4vw, 2.3rem); }
+  p { margin: 0 0 1em; max-width: 62ch; }
+
+  .contenedor {
+    width: min(1040px, 100% - 40px);
+    margin-inline: auto;
+  }
+
+  /* ---------- Encabezado ---------- */
+  .encabezado {
+    position: absolute;
+    inset: 0 0 auto 0;
+    z-index: 2;
+    padding: 18px 0;
+  }
+  .encabezado .contenedor {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    flex-wrap: wrap;
+  }
+  .marca {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: var(--texto);
+    text-decoration: none;
+    font-family: var(--titulos);
+    font-weight: 800;
+    font-size: 1.5rem;
+  }
+  .marca img { width: 36px; height: 36px; display: block; }
+  .menu { display: flex; gap: 20px; flex-wrap: wrap; }
+  .menu a { color: var(--texto); text-decoration: none; font-weight: 600; font-size: 0.95rem; }
+  .menu a:hover { color: var(--sol); }
+
+  /* ---------- Portada ---------- */
+  .portada {
+    position: relative;
+    min-height: max(100svh, 720px);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 110px 0 36px;
+    background-color: #14224F;
+    background-image:
+      linear-gradient(to bottom, rgba(10,17,40,0.6) 0%, rgba(10,17,40,0) 38%, rgba(10,17,40,0) 66%, rgba(10,17,40,0.9) 100%),
+      url("alba-wallpaper.png");
+    background-size: cover;
+    background-position: center bottom;
+  }
+  .portada h1 {
+    font-size: clamp(2.5rem, 7vw, 4.6rem);
+    max-width: 14ch;
+    margin-bottom: 18px;
+  }
+  .portada .bajada {
+    font-size: clamp(1.1rem, 2.2vw, 1.3rem);
+    color: var(--texto);
+    max-width: 46ch;
+    margin-bottom: 26px;
+  }
+  .acciones { display: flex; gap: 12px; flex-wrap: wrap; }
+
+  .boton {
+    display: inline-block;
+    padding: 13px 22px;
+    border-radius: 999px;
+    font-weight: 600;
+    font-size: 1rem;
+    text-decoration: none;
+    border: 2px solid transparent;
+    transition: background-color 0.15s, color 0.15s, border-color 0.15s;
+  }
+  .boton.principal { background: var(--sol); color: #1B1305; }
+  .boton.principal:hover { background: #fff; color: #1B1305; }
+  .boton.secundario { border-color: rgba(255,255,255,0.55); color: var(--texto); }
+  .boton.secundario:hover { border-color: var(--sol); color: var(--sol); }
+  .boton.pausado {
+    border: 2px dashed rgba(255,255,255,0.35);
+    color: var(--suave);
+    cursor: not-allowed;
+  }
+
+  .aviso {
+    background: rgba(10, 17, 40, 0.86);
+    border-left: 5px solid var(--sol);
+    padding: 16px 20px;
+    max-width: 700px;
+    border-radius: 0 10px 10px 0;
+  }
+  .aviso strong { font-family: var(--titulos); font-size: 1.2rem; display: block; margin-bottom: 4px; }
+  .aviso p { margin: 0; color: var(--texto); }
+
+  /* ---------- Secciones ---------- */
+  section.bloque { padding: 84px 0; }
+  section.bloque + section.bloque { border-top: 1px solid var(--linea); }
+  .alterna { background: var(--noche-2); }
+
+  .dos-columnas {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr);
+    gap: 48px;
+    align-items: start;
+  }
+  @media (max-width: 800px) {
+    .dos-columnas { grid-template-columns: 1fr; gap: 28px; }
+    section.bloque { padding: 60px 0; }
+  }
+
+  .intro h2 { margin-bottom: 16px; }
+  .intro p { color: var(--suave); }
+
+  dl.lista { margin: 0; }
+  dl.lista dt {
+    font-family: var(--titulos);
+    font-weight: 800;
+    font-size: 1.2rem;
+    margin-top: 22px;
+  }
+  dl.lista dt:first-child { margin-top: 0; }
+  dl.lista dd { margin: 4px 0 0; color: var(--suave); max-width: 58ch; }
+
+  /* ---------- Línea de avance ---------- */
+  ol.avance {
+    list-style: none;
+    margin: 0;
+    padding: 0 0 0 30px;
+    border-left: 2px solid var(--linea);
+  }
+  ol.avance li { position: relative; padding-bottom: 26px; }
+  ol.avance li:last-child { padding-bottom: 0; }
+  ol.avance li::before {
+    content: "";
+    position: absolute;
+    left: -40px;
+    top: 5px;
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    background: var(--noche-2);
+    border: 2px solid var(--suave);
+  }
+  ol.avance li.listo::before { background: var(--sol); border-color: var(--sol); }
+  ol.avance li.sin-probar::before {
+    background: linear-gradient(90deg, var(--sol) 50%, var(--noche-2) 50%);
+    border-color: var(--sol);
+  }
+  ol.avance li.en-curso::before {
+    border-color: var(--coral);
+    box-shadow: 0 0 0 5px rgba(255, 122, 77, 0.28);
+  }
+  ol.avance .titulo { font-weight: 600; display: block; }
+  ol.avance .estado { font-size: 0.95rem; color: var(--suave); }
+  ol.avance li.listo .estado { color: var(--sol); }
+  ol.avance li.en-curso .estado { color: var(--coral); }
+
+  /* ---------- Código ---------- */
+  .codigo {
+    position: relative;
+    background: #060B1B;
+    border: 1px solid var(--linea);
+    border-radius: 10px;
+    padding: 18px 20px;
+    margin: 20px 0;
+    overflow-x: auto;
+  }
+  .codigo pre {
+    margin: 0;
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    font-size: 0.92rem;
+    line-height: 1.7;
+    color: #D8E2F5;
+  }
+  .codigo .nota { color: #7F8DB0; }
+  .copiar {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background: rgba(255,255,255,0.1);
+    color: var(--texto);
+    border: 0;
+    border-radius: 6px;
+    padding: 6px 12px;
+    font: inherit;
+    font-size: 0.85rem;
+    cursor: pointer;
+  }
+  .copiar:hover { background: rgba(255,255,255,0.2); }
+  .codigo pre { padding-right: 86px; white-space: pre-wrap; overflow-wrap: anywhere; }
+
+  .precaucion { color: var(--suave); font-size: 0.98rem; }
+
+  /* ---------- Pie ---------- */
+  footer { padding: 40px 0 56px; border-top: 1px solid var(--linea); color: var(--suave); font-size: 0.95rem; }
+  footer p { max-width: 70ch; margin-bottom: 0.6em; }
+</style>
+</head>
+<body>
+
+<header class="encabezado">
+  <div class="contenedor">
+    <a class="marca" href="#inicio" aria-label="Alba, inicio">
+      <img src="alba-logo.svg" alt="" width="36" height="36">
+      Alba
+    </a>
+    <nav class="menu" aria-label="Secciones">
+      <a href="#que-es">Qué es</a>
+      <a href="#estado">Estado</a>
+      <a href="#construir">Construirla</a>
+      <a href="#ayudar">Ayudar</a>
+    </nav>
+  </div>
+</header>
+
+<main id="inicio">
+  <section class="portada">
+    <div class="contenedor">
+      <h1>Tu nuevo comienzo en Linux</h1>
+      <p class="bajada">Alba es una distribución basada en Debian, pensada para quien viene de Windows o macOS: ligera, fácil de instalar y lista para jugar.</p>
+      <div class="acciones">
+        <a class="boton principal" href="https://github.com/TU_USUARIO/alba-linux">Ver el código en GitHub</a>
+        <a class="boton secundario" href="#estado">Ver el avance</a>
+        <span class="boton pausado" role="link" aria-disabled="true">Descargar: próximamente</span>
+      </div>
+    </div>
+
+    <div class="contenedor">
+      <div class="aviso" role="note">
+        <strong>Alba está en etapa temprana.</strong>
+        <p>Todavía no hay ISO para descargar y el sistema aún no se ha probado en equipos reales. Lo que ves aquí es el plan y el código inicial, y todo puede cambiar.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="bloque" id="que-es">
+    <div class="contenedor dos-columnas">
+      <div class="intro">
+        <h2>Qué queremos que sea Alba</h2>
+        <p>Cambiar de sistema da miedo cuando todo te parece distinto. Alba busca que el primer día se sienta conocido: un escritorio que reconoces, programas que ya sabes usar y juegos que funcionan sin configurar nada.</p>
+        <p>Es un proyecto independiente. Estas son las metas, no promesas ya cumplidas.</p>
+      </div>
+      <dl class="lista">
+        <dt>Fácil de instalar</dt>
+        <dd>Instalador gráfico en español, con opción de convivir con Windows en el mismo equipo.</dd>
+        <dt>Ligera</dt>
+        <dd>Escritorio XFCE y una ISO de 2 a 3 GB, para que corra bien también en equipos modestos.</dd>
+        <dt>Familiar</dt>
+        <dd>Un selector de estilo al primer arranque: panel y menú al estilo Windows, macOS o clásico.</dd>
+        <dt>Lista para jugar</dt>
+        <dd>Una edición Gamer con Steam, Lutris, Wine, GameMode y el driver de NVIDIA ya incluidos.</dd>
+        <dt>Privada</dt>
+        <dd>Un asistente de voz, "Oye Alba", que reconoce tu voz en tu propio equipo y sin enviar nada a internet.</dd>
+      </dl>
+    </div>
+  </section>
+
+  <section class="bloque alterna" id="estado">
+    <div class="contenedor dos-columnas">
+      <div class="intro">
+        <h2>Dónde va el proyecto</h2>
+        <p>Este es el recorrido hasta la primera versión pública. Los círculos llenos son lo que ya existe; el medio lleno está escrito pero nadie lo ha probado aún.</p>
+      </div>
+      <ol class="avance">
+        <li class="listo">
+          <span class="titulo">Misión, visión e identidad</span>
+          <span class="estado">Listo</span>
+        </li>
+        <li class="sin-probar">
+          <span class="titulo">Esqueleto de construcción con live-build</span>
+          <span class="estado">Escrito, sin probar</span>
+        </li>
+        <li class="sin-probar">
+          <span class="titulo">Tema, fondo, logo y panel estilo Windows</span>
+          <span class="estado">Configurado, sin probar en una ISO real</span>
+        </li>
+        <li class="en-curso">
+          <span class="titulo">Primera ISO construida y probada en máquina virtual</span>
+          <span class="estado">En curso</span>
+        </li>
+        <li>
+          <span class="titulo">Selector de estilo: Windows, macOS o clásico</span>
+          <span class="estado">Pendiente</span>
+        </li>
+        <li>
+          <span class="titulo">Asistente de voz "Oye Alba"</span>
+          <span class="estado">Pendiente</span>
+        </li>
+        <li>
+          <span class="titulo">Pruebas en hardware variado</span>
+          <span class="estado">Pendiente</span>
+        </li>
+        <li>
+          <span class="titulo">Primera ISO pública, comunidad y donaciones</span>
+          <span class="estado">Pendiente</span>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="bloque" id="construir">
+    <div class="contenedor">
+      <h2>Construye la ISO tú mismo</h2>
+      <p style="margin-top:16px; color: var(--suave);">Mientras no haya descarga, la única forma de probar Alba es construirla. Necesitas un equipo o máquina virtual con Debian 12 o 13, 15 GB libres, conexión a internet y una carpeta con sistema de archivos ext4.</p>
+
+      <div class="codigo">
+        <button class="copiar" type="button" id="copiar" hidden>Copiar</button>
+        <pre id="comandos"><span class="nota"># Descarga el proyecto</span>
+git clone https://github.com/TU_USUARIO/alba-linux.git
+cd alba-linux
+
+<span class="nota"># Instala la herramienta de construcción</span>
+sudo apt update &amp;&amp; sudo apt install live-build
+
+<span class="nota"># Construye la edición normal o la Gamer</span>
+chmod +x build.sh
+sudo ./build.sh
+sudo ./build.sh gamer</pre>
+      </div>
+
+      <p class="precaucion">La primera vez tarda entre 20 minutos y 1 hora. La ISO queda en la carpeta <code>build/</code>. Como el build todavía no se ha verificado en todos los equipos, puede fallar: si pasa, abre un reporte en GitHub con las últimas líneas de <code>build/build.log</code>.</p>
+    </div>
+  </section>
+
+  <section class="bloque alterna" id="ayudar">
+    <div class="contenedor dos-columnas">
+      <div class="intro">
+        <h2>Cómo puedes ayudar</h2>
+        <p>Alba es demasiado trabajo para una sola persona. Si quieres sumarte, estas son las formas más útiles en esta etapa.</p>
+      </div>
+      <dl class="lista">
+        <dt>Probar el build</dt>
+        <dd>Construye la ISO en tu equipo o en una máquina virtual y cuéntanos qué funcionó y qué no, en la sección de issues de GitHub.</dd>
+        <dt>Programar</dt>
+        <dd>Falta el selector de estilo y el asistente de voz. Los scripts están en el repositorio.</dd>
+        <dt>Diseñar</dt>
+        <dd>Fondos de pantalla, iconos y variantes del logo para cada estilo de escritorio.</dd>
+        <dt>Traducir y documentar</dt>
+        <dd>Guías de instalación y respuestas a preguntas frecuentes, en español e inglés.</dd>
+        <dt>Donaciones y comunidad</dt>
+        <dd>Todavía no hay canal de donación ni servidor de Discord. Se abrirán cuando exista la primera ISO. Lo recaudado irá a equipos de prueba, hosting y tiempo de desarrollo, y los gastos se publicarán.</dd>
+      </dl>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="contenedor">
+    <p>Alba es un proyecto independiente y de código abierto basado en Debian. No está afiliado ni respaldado por Debian ni por sus desarrolladores.</p>
+    <p>Licencia prevista: GPL-3.0. Código y plan en <a href="https://github.com/TU_USUARIO/alba-linux">GitHub</a>.</p>
+  </div>
+</footer>
+
+<script>
+  (function () {
+    var boton = document.getElementById("copiar");
+    var bloque = document.getElementById("comandos");
+    if (!boton || !bloque || !navigator.clipboard) return;
+    boton.hidden = false;
+    boton.addEventListener("click", function () {
+      navigator.clipboard.writeText(bloque.innerText).then(function () {
+        boton.textContent = "Copiado";
+        setTimeout(function () { boton.textContent = "Copiar"; }, 1800);
+      }, function () {
+        boton.textContent = "No se pudo copiar";
+      });
+    });
+  })();
+</script>
+</body>
+</html>
