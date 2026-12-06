@@ -37,16 +37,7 @@ sudo ./build.sh gamer    # edición Gamer
 
 La ISO queda en la carpeta `build/` con el nombre `alba-normal-FECHA.iso` o `alba-gamer-FECHA.iso`. El registro completo del proceso se guarda en `build/build.log`.
 
-## Estructura del proyecto
-- `MISION-VISION.md`: misión, visión, identidad, estado y plan por fases
-- `build.sh`: configura y construye la ISO con live-build
-- `alba-base.list.chroot`: paquetes de la edición normal
-- `alba-gamer.list.chroot`: paquetes de 64 bits de la edición Gamer
-- `hook-base.chroot.sh`: pasos finales dentro de la ISO (activa Flathub)
-- `hook-gamer.chroot.sh`: habilita i386 e instala Steam, Wine, drivers NVIDIA y herramientas gamer
-- `alba-wallpaper.png`: fondo de pantalla por defecto (también se usa en el inicio de sesión)
-- `alba-logo.svg`: logo de Alba (botón del menú de inicio)
-- `index.html`: página web del proyecto (se publica con GitHub Pages)
+
 
 ## Si el build falla
 Revisa las últimas líneas de `build/build.log`. Los paquetes de la edición Gamer se instalan uno por uno, así que si alguno no existe solo se muestra un aviso (`AVISO: no se pudo instalar ...`) y el build continúa.
