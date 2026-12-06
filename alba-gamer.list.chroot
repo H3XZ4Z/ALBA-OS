@@ -1,0 +1,7 @@
+# Edicion Gamer: solo paquetes amd64 seguros.
+# Los paquetes de 32 bits (Steam, Wine, etc.) se instalan en hook-gamer.chroot.sh
+linux-headers-amd64
+dkms
+mesa-vulkan-drivers
+libvulkan1
+vulkan-tools

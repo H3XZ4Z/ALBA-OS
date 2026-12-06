@@ -1,0 +1,9 @@
+# Resultado de la construcción (pesado y se regenera)
+build/
+*.iso
+*.log
+
+# Archivos temporales
+*~
+*.swp
+.DS_Store

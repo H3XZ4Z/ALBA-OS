@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#070C1F"/>
+      <stop offset="0.45" stop-color="#14224F"/>
+      <stop offset="0.78" stop-color="#6B3B72"/>
+      <stop offset="0.93" stop-color="#E8625A"/>
+      <stop offset="1" stop-color="#FFB45C"/>
+    </linearGradient>
+    <linearGradient id="sun" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFD36B"/>
+      <stop offset="1" stop-color="#FF7A4D"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="960" cy="700" r="620" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFB45C" stop-opacity="0.55"/>
+      <stop offset="0.5" stop-color="#E8625A" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#E8625A" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1A1B3C"/>
+      <stop offset="1" stop-color="#070C1F"/>
+    </linearGradient>
+    <linearGradient id="reflect" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFB45C" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#FFB45C" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Cielo -->
+  <rect width="1920" height="700" fill="url(#sky)"/>
+  <rect width="1920" height="700" fill="url(#glow)"/>
+
+  <!-- Estrellas -->
+  <g fill="#FFFFFF">
+    <circle cx="180" cy="120" r="1.8" opacity="0.8"/>
+    <circle cx="420" cy="260" r="1.4" opacity="0.6"/>
+    <circle cx="610" cy="90" r="2" opacity="0.9"/>
+    <circle cx="820" cy="210" r="1.3" opacity="0.5"/>
+    <circle cx="1100" cy="80" r="1.8" opacity="0.8"/>
+    <circle cx="1290" cy="230" r="1.5" opacity="0.6"/>
+    <circle cx="1500" cy="130" r="2" opacity="0.9"/>
+    <circle cx="1730" cy="290" r="1.4" opacity="0.5"/>
+    <circle cx="1840" cy="90" r="1.7" opacity="0.7"/>
+    <circle cx="300" cy="380" r="1.2" opacity="0.4"/>
+    <circle cx="1650" cy="400" r="1.2" opacity="0.4"/>
+  </g>
+
+  <!-- Mar -->
+  <rect y="700" width="1920" height="380" fill="url(#sea)"/>
+  <path d="M810 700 L1110 700 L1200 1080 L720 1080 Z" fill="url(#reflect)"/>
+
+  <!-- Sol -->
+  <path d="M810 700 A150 150 0 0 1 1110 700 Z" fill="url(#sun)"/>
+
+  <!-- Horizonte -->
+  <rect y="698" width="1920" height="3" fill="#FFD9A0" opacity="0.7"/>
+</svg>
