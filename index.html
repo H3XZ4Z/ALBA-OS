@@ -1,14 +1,15 @@
 <!doctype html>
 <!--
   Página de Alba para GitHub Pages.
-  Antes de publicar: busca "TU_USUARIO" y reemplázalo por tu usuario de GitHub
-  (y "alba-linux" si le pusiste otro nombre al repositorio).
+  Sitio web oficial del proyecto ALBA OS.
 -->
 <html lang="es">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Alba: tu nuevo comienzo en Linux</title>
+<meta name="theme-color" content="#0A1128">
+<link rel="canonical" href="https://h3xz4z.github.io/ALBA-OS/">
+<title>ALBA OS | Tu nuevo comienzo en Linux</title>
 <meta name="description" content="Alba es una distribución Linux basada en Debian, ligera y fácil de instalar. Proyecto en etapa temprana: todavía no hay ISO para descargar.">
 <link rel="icon" href="alba-logo.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -280,9 +281,9 @@
   <section class="portada">
     <div class="contenedor">
       <h1>Tu nuevo comienzo en Linux</h1>
-      <p class="bajada">Alba es una distribución basada en Debian, pensada para quien viene de Windows o macOS: ligera, fácil de instalar y lista para jugar.</p>
+      <p class="bajada">Alba es una distribución basada en Debian, pensada para quien viene de Windows o macOS: ligera, fácil de instalar y preparada para videojuegos.</p>
       <div class="acciones">
-        <a class="boton principal" href="https://github.com/TU_USUARIO/alba-linux">Ver el código en GitHub</a>
+        <a class="boton principal" href="https://github.com/H3XZ4Z/ALBA-OS">Ver el código en GitHub</a>
         <a class="boton secundario" href="#estado">Ver el avance</a>
         <span class="boton pausado" role="link" aria-disabled="true">Descargar: próximamente</span>
       </div>
@@ -305,7 +306,7 @@
       </div>
       <dl class="lista">
         <dt>Fácil de instalar</dt>
-        <dd>Instalador gráfico en español, con opción de convivir con Windows en el mismo equipo.</dd>
+        <dd>Instalador gráfico en español, con la posibilidad de instalar Alba junto a Windows en el mismo equipo.</dd>
         <dt>Ligera</dt>
         <dd>Escritorio XFCE y una ISO de 2 a 3 GB, para que corra bien también en equipos modestos.</dd>
         <dt>Familiar</dt>
@@ -337,9 +338,9 @@
           <span class="titulo">Tema, fondo, logo y panel estilo Windows</span>
           <span class="estado">Configurado, sin probar en una ISO real</span>
         </li>
-        <li class="en-curso">
+        <li>
           <span class="titulo">Primera ISO construida y probada en máquina virtual</span>
-          <span class="estado">En curso</span>
+          <span class="estado">Pendiente de construir y probar</span>
         </li>
         <li>
           <span class="titulo">Selector de estilo: Windows, macOS o clásico</span>
@@ -363,14 +364,14 @@
 
   <section class="bloque" id="construir">
     <div class="contenedor">
-      <h2>Construye la ISO tú mismo</h2>
+      <h2>Construye la imagen ISO</h2>
       <p style="margin-top:16px; color: var(--suave);">Mientras no haya descarga, la única forma de probar Alba es construirla. Necesitas un equipo o máquina virtual con Debian 12 o 13, 15 GB libres, conexión a internet y una carpeta con sistema de archivos ext4.</p>
 
       <div class="codigo">
         <button class="copiar" type="button" id="copiar" hidden>Copiar</button>
         <pre id="comandos"><span class="nota"># Descarga el proyecto</span>
-git clone https://github.com/TU_USUARIO/alba-linux.git
-cd alba-linux
+git clone https://github.com/H3XZ4Z/ALBA-OS.git
+cd alba-os
 
 <span class="nota"># Instala la herramienta de construcción</span>
 sudo apt update &amp;&amp; sudo apt install live-build
@@ -381,7 +382,7 @@ sudo ./build.sh
 sudo ./build.sh gamer</pre>
       </div>
 
-      <p class="precaucion">La primera vez tarda entre 20 minutos y 1 hora. La ISO queda en la carpeta <code>build/</code>. Como el build todavía no se ha verificado en todos los equipos, puede fallar: si pasa, abre un reporte en GitHub con las últimas líneas de <code>build/build.log</code>.</p>
+      <p class="precaucion">La primera construcción puede tardar bastante, según el equipo y la conexión. La ISO queda en la carpeta <code>build/</code>. Como el build todavía no se ha verificado en todos los equipos, puede fallar: si pasa, abre un reporte en GitHub con las últimas líneas de <code>build/build.log</code>.</p>
     </div>
   </section>
 
@@ -399,7 +400,7 @@ sudo ./build.sh gamer</pre>
         <dt>Diseñar</dt>
         <dd>Fondos de pantalla, iconos y variantes del logo para cada estilo de escritorio.</dd>
         <dt>Traducir y documentar</dt>
-        <dd>Guías de instalación y respuestas a preguntas frecuentes, en español e inglés.</dd>
+        <dd>Guías de instalación y respuestas a preguntas frecuentes en español.</dd>
         <dt>Donaciones y comunidad</dt>
         <dd>Todavía no hay canal de donación ni servidor de Discord. Se abrirán cuando exista la primera ISO. Lo recaudado irá a equipos de prueba, hosting y tiempo de desarrollo, y los gastos se publicarán.</dd>
       </dl>
@@ -410,7 +411,7 @@ sudo ./build.sh gamer</pre>
 <footer>
   <div class="contenedor">
     <p>Alba es un proyecto independiente y de código abierto basado en Debian. No está afiliado ni respaldado por Debian ni por sus desarrolladores.</p>
-    <p>Licencia prevista: GPL-3.0. Código y plan en <a href="https://github.com/TU_USUARIO/alba-linux">GitHub</a>.</p>
+    <p>Licencia prevista: GPL-3.0. Código y plan en <a href="https://github.com/H3XZ4Z/ALBA-OS">GitHub</a>.</p>
   </div>
 </footer>
 
