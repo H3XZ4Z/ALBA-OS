@@ -286,6 +286,22 @@
     border-radius: 10px;
   }
   .galeria .logo-caja img { width: 96px; height: 96px; border: 0; border-radius: 0; background: none; }
+  .video {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    overflow: hidden;
+    border: 1px solid var(--linea);
+    border-radius: 10px;
+    background: #060B1B;
+  }
+  .video iframe {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    border: 0;
+  }
 
   /* ---------- Redes ---------- */
   .redes { display: flex; gap: 12px; flex-wrap: wrap; margin: 14px 0 22px; padding: 0; list-style: none; }
@@ -422,6 +438,13 @@
       <p style="margin-top:16px; color: var(--suave);">Estas imágenes muestran los diseños y una maqueta del escritorio de Alba.</p>
 
       <div class="galeria">
+        <figure>
+          <div class="video">
+            <iframe src="https://www.youtube-nocookie.com/embed/UPbsbtSC5nw" title="Vídeo de presentación de Alba" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+          </div>
+          <figcaption><strong>Vídeo de presentación.</strong> Conoce Alba y cómo está evolucionando el proyecto.</figcaption>
+        </figure>
+
         <figure>
           <img src="alba-preview.png" alt="Maqueta del escritorio de Alba: fondo de amanecer sobre el mar, panel inferior estilo Windows y el menú de inicio abierto con Firefox, Archivos, Terminal, Steam y otras aplicaciones." width="1920" height="1080" loading="lazy">
           <figcaption><strong>Maqueta del escritorio.</strong> Ilustración de cómo se vería con el panel estilo Windows y el menú abierto. Los iconos de las aplicaciones están dibujados a mano para la maqueta.</figcaption>
