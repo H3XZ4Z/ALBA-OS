@@ -27,9 +27,11 @@ Ser la distro a la que cualquiera pueda cambiarse en minutos: se instala sin com
 - No es un proyecto con telemetría ni servicios en la nube obligatorios.
 
 ## Estado actual
+**Versión actual: Beta 1.0. La ISO todavía está pendiente de publicación.**
+
 - [x] Misión, visión e identidad (nombre, colores, eslogan)
 - [x] Esqueleto de construcción con `live-build` (ediciones normal y gamer)
-- [ ] Primera ISO construida y probada en máquina virtual
+- [ ] ISO Beta 1.0 construida y probada en máquina virtual
 - [x] Tema (Greybird + Papirus), fondo de pantalla, logo y panel estilo Windows (configurados, aún sin probar en una ISO real)
 - [ ] Más fondos de pantalla y variantes de logo
 - [ ] Selector de estilo
@@ -37,14 +39,14 @@ Ser la distro a la que cualquiera pueda cambiarse en minutos: se instala sin com
 - [ ] Proton-GE preinstalado (hoy se usa el Proton incluido en Steam)
 - [ ] Kernel y Mesa desde backports instalados por defecto (hoy solo está habilitado el repositorio)
 
-## Plan por fases
-1. **Prototipo**: ISO básica con `live-build`, XFCE y Calamares que arranque. *(en curso)*
+## Plan de desarrollo
+1. **Beta 1.0**: preparar la ISO inicial con `live-build`, XFCE y Calamares. *(en curso; ISO pendiente de publicación)*
 2. **Identidad visual**: tema, iconos, fondos de pantalla y logo.
 3. **Selector de estilo**: script que cambia panel, tema, dock y atajos.
 4. **Edición Gamer**: pulir paquetes y drivers; evaluar si pasa a ser casilla del instalador en vez de ISO aparte.
 5. **Asistente de voz**: Vosk + reglas + palabra de activación.
 6. **Pruebas internas** en hardware variado con 2-3 personas.
-7. **Lanzamiento público**: GitHub, donaciones (Ko-fi / Sponsors) y primera ISO.
+7. **Publicación de la ISO**: publicar la imagen y habilitar donaciones (Ko-fi / Sponsors).
 8. **Comunidad**: Discord, plantillas de bugs, colaboradores y hoja de ruta pública.
 
 ## Identidad
