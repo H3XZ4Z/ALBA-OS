@@ -1,15 +1,14 @@
 <!doctype html>
 <!--
   Página de Alba para GitHub Pages.
-  Antes de publicar: busca "TU_USUARIO" y reemplázalo por tu usuario de GitHub
-  (y "alba-linux" si le pusiste otro nombre al repositorio).
+  Los enlaces del sitio apuntan al repositorio H3XZ4Z/ALBA-OS.
 -->
 <html lang="es">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Alba: tu nuevo comienzo en Linux</title>
-<meta name="description" content="Alba es una distribución Linux basada en Debian, ligera y fácil de instalar. Proyecto en etapa temprana: todavía no hay ISO para descargar.">
+<meta name="description" content="Alba es una distribución Linux basada en Debian, ligera y fácil de instalar. Conoce la versión Beta 1.0 y sigue su desarrollo.">
 <link rel="icon" href="alba-logo.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -331,16 +330,15 @@
       <h1>Tu nuevo comienzo en Linux</h1>
       <p class="bajada">Alba es una distribución basada en Debian, pensada para quien viene de Windows o macOS: ligera, fácil de instalar y lista para jugar.</p>
       <div class="acciones">
-        <a class="boton principal" href="https://github.com/TU_USUARIO/alba-linux">Ver el código en GitHub</a>
+        <a class="boton principal" href="https://github.com/H3XZ4Z/ALBA-OS">Ver el código en GitHub</a>
         <a class="boton secundario" href="#estado">Ver el avance</a>
-        <span class="boton pausado" role="link" aria-disabled="true">Descargar: próximamente</span>
       </div>
     </div>
 
     <div class="contenedor">
       <div class="aviso" role="note">
-        <strong>Alba está en etapa temprana.</strong>
-        <p>Todavía no hay ISO para descargar y el sistema aún no se ha probado en equipos reales. Lo que ves aquí es el plan y el código inicial, y todo puede cambiar.</p>
+        <strong>Alba está en su versión Beta 1.0.</strong>
+        <p>Esta versión marca el inicio de las pruebas y mejoras del sistema. Sigue el avance y participa en su desarrollo desde el repositorio.</p>
       </div>
     </div>
   </section>
@@ -371,7 +369,7 @@
     <div class="contenedor dos-columnas">
       <div class="intro">
         <h2>Dónde va el proyecto</h2>
-        <p>Este es el recorrido hasta la primera versión pública. Los círculos llenos son lo que ya existe; el medio lleno está escrito pero nadie lo ha probado aún.</p>
+        <p>Este es el recorrido de desarrollo de Alba. Los círculos llenos indican lo completado; el medio lleno señala trabajo en curso.</p>
       </div>
       <ol class="avance">
         <li class="listo">
@@ -387,7 +385,7 @@
           <span class="estado">Configurado, sin probar en una ISO real</span>
         </li>
         <li class="en-curso">
-          <span class="titulo">Primera ISO construida y probada en máquina virtual</span>
+          <span class="titulo">Pruebas de construcción en máquina virtual</span>
           <span class="estado">En curso</span>
         </li>
         <li>
@@ -403,7 +401,7 @@
           <span class="estado">Pendiente</span>
         </li>
         <li>
-          <span class="titulo">Primera ISO pública, comunidad y donaciones</span>
+          <span class="titulo">Comunidad y donaciones</span>
           <span class="estado">Pendiente</span>
         </li>
       </ol>
@@ -413,7 +411,7 @@
   <section class="bloque" id="capturas">
     <div class="contenedor">
       <h2>Cómo va quedando</h2>
-      <p style="margin-top:16px; color: var(--suave);">Todavía no hay una ISO funcionando, así que estas imágenes son diseños y una maqueta, no capturas del sistema real. Cuando exista la primera ISO, aquí irán las capturas verdaderas.</p>
+      <p style="margin-top:16px; color: var(--suave);">Estas imágenes muestran los diseños y una maqueta del escritorio de Alba.</p>
 
       <div class="galeria">
         <figure>
@@ -438,13 +436,13 @@
   <section class="bloque alterna" id="construir">
     <div class="contenedor">
       <h2>Construye la ISO tú mismo</h2>
-      <p style="margin-top:16px; color: var(--suave);">Mientras no haya descarga, la única forma de probar Alba es construirla. Necesitas un equipo o máquina virtual con Debian 12 o 13, 15 GB libres, conexión a internet y una carpeta con sistema de archivos ext4.</p>
+      <p style="margin-top:16px; color: var(--suave);">Si quieres colaborar con el desarrollo, puedes construir Alba en un equipo o máquina virtual con Debian 12 o 13, 15 GB libres, conexión a internet y una carpeta con sistema de archivos ext4.</p>
 
       <div class="codigo">
         <button class="copiar" type="button" id="copiar" hidden>Copiar</button>
         <pre id="comandos"><span class="nota"># Descarga el proyecto</span>
-git clone https://github.com/TU_USUARIO/alba-linux.git
-cd alba-linux
+git clone https://github.com/H3XZ4Z/ALBA-OS.git
+cd ALBA-OS
 
 <span class="nota"># Instala la herramienta de construcción</span>
 sudo apt update &amp;&amp; sudo apt install live-build
@@ -455,7 +453,7 @@ sudo ./build.sh
 sudo ./build.sh gamer</pre>
       </div>
 
-      <p class="precaucion">La primera vez tarda entre 20 minutos y 1 hora. La ISO queda en la carpeta <code>build/</code>. Como el build todavía no se ha verificado en todos los equipos, puede fallar: si pasa, abre un reporte en GitHub con las últimas líneas de <code>build/build.log</code>.</p>
+      <p class="precaucion">La primera vez tarda entre 20 minutos y 1 hora. La ISO queda en la carpeta <code>build/</code>. Si el build falla, abre un reporte en GitHub con las últimas líneas de <code>build/build.log</code>.</p>
     </div>
   </section>
 
@@ -475,7 +473,7 @@ sudo ./build.sh gamer</pre>
         <dt>Traducir y documentar</dt>
         <dd>Guías de instalación y respuestas a preguntas frecuentes, en español e inglés.</dd>
         <dt>Donaciones y comunidad</dt>
-        <dd>Todavía no hay canal de donación ni servidor de Discord. Se abrirán cuando exista la primera ISO. Lo recaudado irá a equipos de prueba, hosting y tiempo de desarrollo, y los gastos se publicarán.</dd>
+        <dd>Todavía no hay canal de donación ni servidor de Discord. Se anunciarán cuando estén disponibles. Lo recaudado irá a equipos de prueba, hosting y tiempo de desarrollo, y los gastos se publicarán.</dd>
       </dl>
     </div>
   </section>
@@ -485,12 +483,12 @@ sudo ./build.sh gamer</pre>
   <div class="contenedor">
     <p>Sigue el avance del proyecto:</p>
     <ul class="redes">
-      <li><a href="https://www.instagram.com/epxzl_" target="_blank" rel="noopener noreferrer me">Instagram</a></li>
+      <li><a href="https://www.instagram.com/_alba_os/" target="_blank" rel="noopener noreferrer me">Instagram @_alba_os</a></li>
       <li><a href="https://www.facebook.com/share/1FiRNWwqCS/" target="_blank" rel="noopener noreferrer me">Facebook</a></li>
-      <li><a href="https://github.com/TU_USUARIO/alba-linux" target="_blank" rel="noopener noreferrer me">GitHub</a></li>
+      <li><a href="https://github.com/H3XZ4Z/ALBA-OS" target="_blank" rel="noopener noreferrer me">GitHub</a></li>
     </ul>
     <p>Alba es un proyecto independiente y de código abierto basado en Debian. No está afiliado ni respaldado por Debian ni por sus desarrolladores.</p>
-    <p>Licencia prevista: GPL-3.0. Código y plan en <a href="https://github.com/TU_USUARIO/alba-linux">GitHub</a>.</p>
+    <p>Licencia prevista: GPL-3.0. Código y plan en <a href="https://github.com/H3XZ4Z/ALBA-OS">GitHub</a>.</p>
   </div>
 </footer>
 
