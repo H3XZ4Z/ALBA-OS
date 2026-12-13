@@ -1,50 +1,179 @@
-# Alba
+# <img src="./alba-logo.svg" width="52" align="center" /> ALBA OS
 
-> Tu nuevo comienzo en Linux.
+<div align="center">
 
-Alba es una distribución Linux basada en Debian, ligera, fácil de instalar y lista para jugar. Está pensada para quien viene de Windows, macOS u otros sistemas.
+### Tu nuevo comienzo en Linux
 
-**Estado:** versión Beta 1.0. La ISO todavía está pendiente de publicación. El detalle del avance está en `MISION-VISION.md`.
+**Una distribución basada en Debian, ligera, familiar y preparada para jugar.**
 
-## Características
-- Debian estable (trixie) + XFCE + instalador Calamares
-- Flatpak y Flathub activados de fábrica
-- Escritorio con tema Greybird, iconos Papirus, fondo y logo de Alba
-- Panel inferior estilo Windows (menú Whisker, ventanas, bandeja y reloj)
-- Acceso directo "Instalar" en el escritorio de la sesión en vivo
-- Edición Gamer: Steam, Lutris, Wine, GameMode, MangoHud, Gamescope y driver NVIDIA
+[![Sitio web](https://img.shields.io/badge/Sitio_web-Visitar-FF7A4D?style=for-the-badge&logo=internet-explorer&logoColor=white)](https://h3xz4z.github.io/ALBA-OS/)
+[![Estado](https://img.shields.io/badge/Estado-Beta_1.0-FFD36B?style=for-the-badge&logo=linux&logoColor=0A1128)](MISION-VISION.md)
+[![Licencia](https://img.shields.io/badge/Licencia-GPL--3.0-6B3B72?style=for-the-badge&logo=gnu&logoColor=white)](#licencia)
+[![Instagram](https://img.shields.io/badge/Instagram-Síguenos-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/_alba_os/)
 
-## Planeado
-- Selector de estilo: Windows, macOS o clásico
-- Asistente de voz local ("Oye Alba")
-- Proton-GE preinstalado
-- Kernel y Mesa desde backports por defecto
+</div>
 
-## Requisitos para construir la ISO
-- Debian 12/13 (recomendado) o Ubuntu reciente, con permisos de root
-- Conexión a internet
-- Al menos 15 GB libres, en un sistema de archivos ext4
-  (no uses carpetas compartidas de VirtualBox ni NTFS)
+<br>
 
-## Cómo construir la ISO
+<img src="./alba-preview.png" alt="Vista previa del escritorio de ALBA OS" width="100%">
+
+> ALBA OS busca que cambiar de sistema no sea complicado: combina un escritorio XFCE familiar, una instalación gráfica y herramientas listas para usar, sin perder ligereza ni privacidad.
+
+---
+
+## 🌅 ¿Qué es ALBA OS?
+
+ALBA OS es un proyecto independiente basado en **Debian 13 “trixie”**. Está pensado para personas que llegan desde Windows, macOS u otras distribuciones y quieren una experiencia Linux sencilla, moderna y accesible.
+
+Actualmente se encuentra en **desarrollo activo**, como parte de la versión **Beta 1.0**. La ISO todavía está pendiente de publicación.
+
+| Estado | Plataforma | Arquitectura | Escritorio |
+|:---:|:---:|:---:|:---:|
+| 🚧 Beta 1.0 | Debian 13 Trixie | 64 bits | XFCE |
+
+---
+
+## ✨ Experiencia familiar
+
+<table>
+  <tr>
+    <td width="50%">
+      <h3>🖥️ Escritorio reconocible</h3>
+      XFCE con panel estilo Windows, menú Whisker, bandeja, reloj y un fondo diseñado para ALBA.
+    </td>
+    <td width="50%">
+      <h3>🎮 Lista para jugar</h3>
+      Edición Gamer con Steam, Lutris, Wine, GameMode, MangoHud y soporte para controladores.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <h3>📦 Herramientas listas</h3>
+      Firefox, LibreOffice, VLC, Flatpak y Flathub disponibles desde el primer arranque.
+    </td>
+    <td width="50%">
+      <h3>🔒 Privacidad ante todo</h3>
+      El asistente de voz está diseñado para funcionar localmente, sin enviar voz ni datos a la nube.
+    </td>
+  </tr>
+</table>
+
+---
+
+## 🎮 Elige tu edición
+
+| | ALBA OS Normal | ALBA OS Gamer |
+|:---|:---:|:---:|
+| **Ideal para** | Uso diario, oficina y navegación | Juegos y entretenimiento |
+| **XFCE** | ✅ | ✅ |
+| **Firefox, VLC y LibreOffice** | ✅ | ✅ |
+| **Flatpak / Flathub** | ✅ | ✅ |
+| **Steam** | ❌ | ✅ |
+| **Lutris y Wine** | ❌ | ✅ |
+| **GameMode y MangoHud** | ❌ | ✅ |
+
+---
+
+## 💻 Requisitos
+
+### Para construir la ISO
+
+| Componente | Requisito |
+|:---|:---|
+| Sistema anfitrión | Debian 12/13 recomendado o Ubuntu reciente |
+| Permisos | Acceso de administrador (`sudo`) |
+| Arquitectura | 64 bits |
+| Conexión | Internet |
+| Almacenamiento | Al menos 15 GB libres |
+| Sistema de archivos | ext4 recomendado |
+
+> ⚠️ Las carpetas compartidas de VirtualBox, NTFS y otros sistemas de archivos con permisos incompatibles pueden provocar errores durante el build.
+
+### Para usar ALBA OS
+
+| Nivel | Procesador | RAM | Almacenamiento | Gráficos |
+|:---|:---|:---|:---|:---|
+| **Mínimo** | Dual Core 2 GHz | 4 GB | 25 GB | Compatible con XFCE |
+| **Recomendado** | Quad Core | 8 GB o más | 50 GB SSD | Aceleración 3D |
+| **Gamer** | 4 núcleos o más | 16 GB recomendado | SSD | GPU compatible |
+
+---
+
+## 🚀 Construir tu propia ISO
 
 ```bash
-sudo apt update && sudo apt install live-build
+# Instala live-build
+sudo apt update
+sudo apt install live-build
+
+# Descarga el proyecto
+git clone https://github.com/H3XZ4Z/ALBA-OS.git
+cd ALBA-OS
 chmod +x build.sh
-sudo ./build.sh          # edición normal
-sudo ./build.sh gamer    # edición Gamer
+
+# Edición Normal
+sudo ./build.sh
+
+# Edición Gamer
+sudo ./build.sh gamer
 ```
 
-La ISO queda en la carpeta `build/` con el nombre `alba-normal-FECHA.iso` o `alba-gamer-FECHA.iso`. El registro completo del proceso se guarda en `build/build.log`.
+La primera construcción puede tardar entre **20 minutos y 1 hora**.
 
+Las imágenes se guardan en `build/`:
 
+- `alba-normal-FECHA.iso`
+- `alba-gamer-FECHA.iso`
 
-## Si el build falla
-Revisa las últimas líneas de `build/build.log`. Los paquetes de la edición Gamer se instalan uno por uno, así que si alguno no existe solo se muestra un aviso (`AVISO: no se pudo instalar ...`) y el build continúa.
+Si ocurre un fallo, revisa las últimas líneas de `build/build.log`.
 
+---
 
-## Contribuir
-Pronto habrá guía de contribución, plantillas de reportes y una comunidad abierta. La ISO de la versión Beta 1.0 todavía está pendiente de publicación.
+## 🗺️ Desarrollo
 
+- [x] Misión, visión e identidad
+- [x] Base de construcción con `live-build`
+- [x] Tema, fondo, logo y panel estilo Windows
+- [x] Ediciones Normal y Gamer
+- [ ] Construcción y pruebas de la ISO Beta 1.0
+- [ ] Publicación de la ISO
+- [ ] Selector de estilo Windows, macOS o clásico
+- [ ] Asistente de voz local “Oye Alba”
+- [ ] Pruebas en hardware variado
 
+Consulta la hoja de ruta completa en [`MISION-VISION.md`](./MISION-VISION.md).
 
+---
+
+## 🤝 Contribuir
+
+Toda ayuda suma, especialmente en esta etapa:
+
+- Probar el build en una máquina física o virtual
+- Reportar errores y hardware compatible
+- Mejorar scripts y documentación
+- Diseñar fondos, iconos y variantes del logo
+- Traducir guías al inglés y otros idiomas
+
+Abre un issue en GitHub con el entorno usado y las últimas líneas del registro si encuentras un problema.
+
+---
+
+## 🌐 Comunidad
+
+<div align="center">
+
+[![Sitio web](https://img.shields.io/badge/ALBA_OS-Sitio_web-FF7A4D?style=for-the-badge)](https://h3xz4z.github.io/ALBA-OS/)
+[![GitHub](https://img.shields.io/badge/GitHub-Repositorio-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/H3XZ4Z/ALBA-OS)
+[![Instagram](https://img.shields.io/badge/Instagram-@_alba__os-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/_alba_os/)
+[![Facebook](https://img.shields.io/badge/Facebook-Comunidad-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/share/1FiRNWwqCS/)
+
+</div>
+
+---
+
+## Licencia
+
+La licencia prevista para el proyecto es **GPL-3.0**.
+
+ALBA OS es un proyecto independiente basado en Debian. No está afiliado ni respaldado por Debian ni por sus desarrolladores.
