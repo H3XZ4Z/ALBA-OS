@@ -1,4 +1,4 @@
-# <img src="./alba-logo.svg" width="52" align="center" /> ALBA OS
+# <img src="./alba-logo.svg" width="52" align="center" /> Alba OS
 
 <div align="center">
 
@@ -8,22 +8,22 @@
 
 [![Sitio web](https://img.shields.io/badge/Sitio_web-Visitar-FF7A4D?style=for-the-badge&logo=internet-explorer&logoColor=white)](https://h3xz4z.github.io/ALBA-OS/)
 [![Estado](https://img.shields.io/badge/Estado-Beta_1.0-FFD36B?style=for-the-badge&logo=linux&logoColor=0A1128)](MISION-VISION.md)
-[![Licencia](https://img.shields.io/badge/Licencia-GPL--3.0-6B3B72?style=for-the-badge&logo=gnu&logoColor=white)](#licencia)
+[![Licencia](https://img.shields.io/badge/Licencia-GPL--3.0-6B3B72?style=for-the-badge&logo=gnu&logoColor=white)](LICENSE)
 [![Instagram](https://img.shields.io/badge/Instagram-Síguenos-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/_alba_os/)
 
 </div>
 
 <br>
 
-<img src="./alba-preview.png" alt="Vista previa del escritorio de ALBA OS" width="100%">
+<img src="./alba-preview.png" alt="Vista previa del escritorio de Alba OS" width="100%">
 
-> ALBA OS busca que cambiar de sistema no sea complicado: combina un escritorio XFCE familiar, una instalación gráfica y herramientas listas para usar, sin perder ligereza ni privacidad.
+> Alba OS busca que cambiar de sistema no sea complicado: combina un escritorio XFCE familiar, una instalación gráfica y herramientas listas para usar, sin perder ligereza ni privacidad.
 
 ---
 
-## 🌅 ¿Qué es ALBA OS?
+## 🌅 ¿Qué es Alba OS?
 
-ALBA OS es un proyecto independiente basado en **Debian 13 “trixie”**. Está pensado para personas que llegan desde Windows, macOS u otras distribuciones y quieren una experiencia Linux sencilla, moderna y accesible.
+Alba OS es un proyecto independiente basado en **Debian 13 “trixie”**. Está pensado para personas que llegan desde Windows, macOS u otras distribuciones y quieren una experiencia Linux sencilla, moderna y accesible.
 
 Actualmente se encuentra en **desarrollo activo**, como parte de la versión **Beta 1.0**. La ISO todavía está pendiente de publicación.
 
@@ -62,7 +62,7 @@ Actualmente se encuentra en **desarrollo activo**, como parte de la versión **B
 
 ## 🎮 Elige tu edición
 
-| | ALBA OS Normal | ALBA OS Gamer |
+| | Alba OS Normal | Alba OS Gamer |
 |:---|:---:|:---:|
 | **Ideal para** | Uso diario, oficina y navegación | Juegos y entretenimiento |
 | **XFCE** | ✅ | ✅ |
@@ -89,13 +89,15 @@ Actualmente se encuentra en **desarrollo activo**, como parte de la versión **B
 
 > ⚠️ Las carpetas compartidas de VirtualBox, NTFS y otros sistemas de archivos con permisos incompatibles pueden provocar errores durante el build.
 
-### Para usar ALBA OS
+### Para usar Alba OS
+
+Las cifras siguientes son **estimaciones iniciales** hasta completar pruebas medibles en una máquina virtual y en hardware real.
 
 | Nivel | Procesador | RAM | Almacenamiento | Gráficos |
 |:---|:---|:---|:---|:---|
-| **Mínimo** | Dual Core 2 GHz | 4 GB | 25 GB | Compatible con XFCE |
-| **Recomendado** | Quad Core | 8 GB o más | 50 GB SSD | Aceleración 3D |
-| **Gamer** | 4 núcleos o más | 16 GB recomendado | SSD | GPU compatible |
+| **Mínimo** | Dual Core 2 GHz | 4 GB estimados | 25 GB estimados | Compatible con XFCE |
+| **Recomendado** | Quad Core | 8 GB o más | 50 GB SSD estimados | Aceleración 3D |
+| **Gamer** | 4 núcleos o más | 8 GB mínimo / 16 GB recomendado | SSD | GPU compatible |
 
 ---
 
@@ -135,7 +137,8 @@ Si ocurre un fallo, revisa las últimas líneas de `build/build.log`.
 - [x] Base de construcción con `live-build`
 - [x] Tema, fondo, logo y panel estilo Windows
 - [x] Ediciones Normal y Gamer
-- [ ] Construcción y pruebas de la ISO Beta 1.0
+- [x] Construcción inicial de la ISO Beta 1.0
+- [ ] Pruebas ampliadas de la ISO Beta 1.0
 - [ ] Publicación de la ISO
 - [ ] Selector de estilo Windows, macOS o clásico
 - [ ] Asistente de voz local “Oye Alba”
@@ -157,6 +160,10 @@ Toda ayuda suma, especialmente en esta etapa:
 
 Abre un issue en GitHub con el entorno usado y las últimas líneas del registro si encuentras un problema.
 
+- [Abrir un issue](https://github.com/H3XZ4Z/ALBA-OS/issues/new/choose)
+- [Guía de contribución](CONTRIBUTING.md)
+- [Plantilla de reporte de error](.github/ISSUE_TEMPLATE/bug_report.md)
+
 ---
 
 ## 🌐 Comunidad
@@ -176,4 +183,4 @@ Abre un issue en GitHub con el entorno usado y las últimas líneas del registro
 
 La licencia prevista para el proyecto es **GPL-3.0**.
 
-ALBA OS es un proyecto independiente basado en Debian. No está afiliado ni respaldado por Debian ni por sus desarrolladores.
+Alba OS es un proyecto independiente basado en Debian. No está afiliado ni respaldado por Debian ni por sus desarrolladores.
