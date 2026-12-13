@@ -4,7 +4,7 @@
 
 Alba es una distribución Linux basada en Debian, ligera, fácil de instalar y lista para jugar. Está pensada para quien viene de Windows, macOS u otros sistemas.
 
-**Estado:** prototipo temprano. Todavía no hay ISO pública. El detalle del avance está en `MISION-VISION.md`.
+**Estado:** versión Beta 1.0. La ISO todavía está pendiente de publicación. El detalle del avance está en `MISION-VISION.md`.
 
 ## Características
 - Debian estable (trixie) + XFCE + instalador Calamares
@@ -44,7 +44,7 @@ Revisa las últimas líneas de `build/build.log`. Los paquetes de la edición Ga
 
 
 ## Contribuir
-Pronto habrá guía de contribución, plantillas de reportes y una comunidad abierta. Por ahora el proyecto está en fase de prototipo.
+Pronto habrá guía de contribución, plantillas de reportes y una comunidad abierta. La ISO de la versión Beta 1.0 todavía está pendiente de publicación.
 
 
 
